@@ -17,7 +17,7 @@ A `.arena` formátum a Call of Duty (2003) **kizárólag Multiplayer (`CoD1 MP`)
 - **Stock `.arena` fájlok:** 1 (`mp/codmaps.arena` ← `pakb.pk3`)
 - **Regisztrált stock MP pályák:** **16**
 - **Használt kulcsok:** `map` (16), `longname` (16), `gametype` (16)
-- **Játékmód lefedettség:** `dm` (16/16), `tdm` (16/16), `re` (16/16), `bel` (16/16), `hq` (16/16), `hqt` (16/16), `sd` (14/16)
+- **Játékmód lefedettség:** `dm` (16/16), `tdm` (16/16), `re` (16/16), `bel` (16/16), `hq` (16/16), `sd` (14/16)
 
 ---
 
@@ -31,7 +31,7 @@ Forrás: `mp/codmaps.arena` (`pakb.pk3`).
 {
     map         "mp_harbor"
     longname    "MPUI_HARBOR"
-    gametype    "dm tdm re sd bel hq hqt"
+    gametype    "dm tdm re sd bel hq"
 }
 ```
 
@@ -39,22 +39,22 @@ Forrás: `mp/codmaps.arena` (`pakb.pk3`).
 
 | `map` | `longname` (lokalizációs kulcs) | `gametype` (támogatott módok) |
 |---|---|---|
-| `mp_bocage` | `mp_bocage` | `dm tdm sd re bel hq hqt` |
-| `mp_brecourt` | `mp_brecourt` | `dm tdm sd re bel hq hqt` |
-| `mp_carentan` | `mp_carentan` | `dm tdm sd re bel hq hqt` |
-| `mp_chateau` | `mp_chateau` | `dm tdm re bel hq hqt` |
-| `mp_dawnville` | `mp_dawnville` | `dm tdm sd re bel hq hqt` |
-| `mp_depot` | `mp_depot` | `dm tdm sd re bel hq hqt` |
-| `mp_harbor` | `mp_harbor` | `dm tdm sd re bel hq hqt` |
-| `mp_hurtgen` | `mp_hurtgen` | `dm tdm sd re bel hq hqt` |
-| `mp_neuville` | `mp_neuville` | `dm tdm sd re bel hq hqt` |
-| `mp_pavlov` | `mp_pavlov` | `dm tdm sd re bel hq hqt` |
-| `mp_powcamp` | `mp_powcamp` | `dm tdm re sd bel hq hqt` |
-| `mp_railyard` | `mp_railyard` | `dm tdm sd re bel hq hqt` |
-| `mp_rocket` | `mp_rocket` | `dm tdm sd re bel hq hqt` |
-| `mp_ship` | `mp_ship` | `dm tdm re bel hq hqt` |
-| `mp_stalingrad` | `mp_stalingrad` | `dm tdm sd re bel hq hqt` |
-| `mp_tigertown` | `mp_tigertown` | `dm tdm sd re bel hq hqt` |
+| `mp_bocage` | `mp_bocage` | `dm tdm sd re bel hq` |
+| `mp_brecourt` | `mp_brecourt` | `dm tdm sd re bel hq` |
+| `mp_carentan` | `mp_carentan` | `dm tdm sd re bel hq` |
+| `mp_chateau` | `mp_chateau` | `dm tdm re bel hq` |
+| `mp_dawnville` | `mp_dawnville` | `dm tdm sd re bel hq` |
+| `mp_depot` | `mp_depot` | `dm tdm sd re bel hq` |
+| `mp_harbor` | `mp_harbor` | `dm tdm sd re bel hq` |
+| `mp_hurtgen` | `mp_hurtgen` | `dm tdm sd re bel hq` |
+| `mp_neuville` | `mp_neuville` | `dm tdm sd re bel hq` |
+| `mp_pavlov` | `mp_pavlov` | `dm tdm sd re bel hq` |
+| `mp_powcamp` | `mp_powcamp` | `dm tdm re sd bel hq` |
+| `mp_railyard` | `mp_railyard` | `dm tdm sd re bel hq` |
+| `mp_rocket` | `mp_rocket` | `dm tdm sd re bel hq` |
+| `mp_ship` | `mp_ship` | `dm tdm re bel hq` |
+| `mp_stalingrad` | `mp_stalingrad` | `dm tdm sd re bel hq` |
+| `mp_tigertown` | `mp_tigertown` | `dm tdm sd re bel hq` |
 
 ## 3. Játékmód-támogatás összesítése
 
@@ -65,7 +65,6 @@ Forrás: `mp/codmaps.arena` (`pakb.pk3`).
 | `re` | 16 |
 | `bel` | 16 |
 | `hq` | 16 |
-| `hqt` | 16 |
 | `sd` | 14 |
 
 *(Megjegyzés: `sd` — Search & Destroy — 14/16 gyári pályán aktív. A 2 kivétel: **`mp_chateau`** és **`mp_ship`**. A gyári `mp/codmaps.arena` és `mp_stalingrad.bsp` alapján az `mp_stalingrad` deklarálja az `sd` módot és tartalmazza az `mp_searchanddestroy_*` + `bombzone_A/B` entitásokat.)*

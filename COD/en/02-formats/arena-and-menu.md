@@ -7,14 +7,14 @@ Stock MP uses a single registry file: `mp/codmaps.arena` (`pakb.pk3`), registeri
 {
     map         "mp_harbor"
     longname    "MPUI_HARBOR"
-    gametype    "dm tdm re sd bel hq hqt"
+    gametype    "dm tdm re sd bel hq"
 }
 ```
 
 ### Stock MP Map & Gametype Coverage (16 Maps)
-- **All 16 maps** declare `dm`, `tdm`, `re`, `bel`, `hq`, `hqt`.
+- **All 16 maps** declare `dm`, `tdm`, `re`, `bel`, `hq`.
 - **14 / 16 maps** declare `sd` (Search & Destroy). The **2 maps without `sd`** are **`mp_chateau`** and **`mp_ship`**.
-- Verified against retail `mp/codmaps.arena` and `mp_stalingrad.bsp`: **`mp_stalingrad` declares `sd`** (`dm tdm sd re bel hq hqt`) and contains `mp_searchanddestroy_spawn_allied`, `mp_searchanddestroy_spawn_axis`, `mp_searchanddestroy_intermission`, `bombzone_A`, and `bombzone_B`.
+- Verified against retail `mp/codmaps.arena` and `mp_stalingrad.bsp`: **`mp_stalingrad` declares `sd`** (`dm tdm sd re bel hq`) and contains `mp_searchanddestroy_spawn_allied`, `mp_searchanddestroy_spawn_axis`, `mp_searchanddestroy_intermission`, `bombzone_A`, and `bombzone_B`.
 
 ---
 
