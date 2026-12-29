@@ -4,6 +4,8 @@
 
 A field guide to **Call of Duty (2003), retail v1.5** for modders, tool authors and engine developers. Explore single-player and multiplayer GSC, asset formats and debugging techniques. You can use the examples with your own tools and engine.
 
+> **Methodology — No Binary Reverse Engineering & Real Playtesting:** **No executable binaries (`.exe`, `.dll`, `.so`) were reverse-engineered, disassembled, or decompiled** for this documentation. All findings are derived strictly from analyzing text/data game assets (`.gsc`, `.bsp`, `.map`, `.shader`, `.csv`, `.menu`, `.str`, `.efx`, `.atr`, `keys.txt`, etc.), documented file formats, and **real playtesting**.
+
 **Author and editor** · [thundr89](https://github.com/thundr89)
 
 **AI assistance**
@@ -23,6 +25,8 @@ This reference is a work in progress. A stock example shows one way a call is us
 ## Magyarul
 
 A **Call of Duty (2003) 1.5-ös kiadásához** készült kézikönyv modkészítőknek, eszközfejlesztőknek és játékmotorok fejlesztőinek szól. Az egy- és többjátékos GSC-szkriptekhez, a fájlformátumokhoz és a hibakereséshez ad gyakorlati útmutatót. A használatához nincs szükség konkrét motorra vagy fejlesztőkörnyezetre.
+
+> **Módszertan — Nem történt bináris visszafejtés & Valós playtest:** A dokumentáció elkészítése során **egyetlen futtatható bináris állomány (`.exe`, `.dll`, `.so`) sem lett visszafejtve, szétszerelve vagy dekompilálva**. Minden megállapítás kizárólag a szöveges és adat-assetek (`.gsc`, `.bsp`, `.map`, `.shader`, `.csv`, `.menu`, `.str`, `.efx`, `.atr`, `keys.txt`, stb.) elemzésén, dokumentált formátumokon és **valós playtest-eken** alapul.
 
 **Szerző és szerkesztő** · [thundr89](https://github.com/thundr89)
 

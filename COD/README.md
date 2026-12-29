@@ -5,6 +5,8 @@
 An engine-agnostic, corpus-verified technical reference of Call of Duty 1 (2003, retail v1.5) scripting, binary/text asset formats, and reimplementation traps derived from static and runtime analysis of all stock archives (`pak0.pk3`–`pakb.pk3`, 809 `.gsc` scripts, 49 `.bsp` maps, 473 stock `collmaps/*.map`, 35 `.shader` files, `xmodel`/`xanim`, and all auxiliary formats).
 
 > **Engine-Agnostic Policy:** All engine-side endpoints and internal host subsystems are expressed using abstract placeholders (`<ENGINE_*>`, `<VM_*>`, `<HOST_*>`) accompanied by behavioral explanations.
+>
+> **No Binary Reverse Engineering & Real Playtesting / Nem történt bináris visszafejtés & Valós playtest:** **No executable binaries (`.exe`, `.dll`, `.so`) were reverse-engineered, disassembled, or decompiled** for this reference. Every entry is derived strictly from text/data asset analysis and **real playtesting**. *(A dokumentáció során egyetlen futtatható bináris sem lett visszafejtve; minden megállapítás kizárólag a szöveges/adat-assetek elemzésén és valós playtest-eken alapul.)*
 
 ---
 
