@@ -1,5 +1,7 @@
 # Engine & Reimplementation Traps
 
+[Tracing SP events and stalled movement](../03-traps/sp-event-and-movement-cases.md) · Training / Pathfinder / Burnville
+
 Verified engine/reimplementation pitfalls across VM, AI, animation, savegame, UI, and collision subsystems. All engine hooks are abstracted via `<ENGINE_*>`, `<VM_*>`, and `<HOST_*>` placeholders.
 
 Total entries: **11**

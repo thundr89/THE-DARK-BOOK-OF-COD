@@ -1,5 +1,7 @@
 # Agent és Fejlesztői Hibakeresési Workflow
 
+[SP események és elakadások nyomkövetése](../03-traps/sp-event-and-movement-cases.md) · Training / Pathfinder / Burnville
+
 > **Alapaxióma:** A gyári Call of Duty (2003) `.gsc` fájlok **23 éve validálva vannak**. Kiindulópontként hibátlannak kell tekinteni őket. Ha egy animáció, trigger, AI-osztag, löveg, jármű vagy játékmód hibásan működik, a gyökérok szinte mindig a `<VM_RUNTIME>` szemantikában, egy `<ENGINE_*>` végpont eltérésében vagy a `.bsp`/`.map` entitás-adatok fordításában van — nem a gyári `.gsc` átírásával szabad elfedni.
 
 > **Anti-pattern (tilos innen indulni):** Köztes helper scripteknél (`maps/_anim.gsc`, `animscripts/shared.gsc`, `maps/_utility.gsc`) kezdeni a nyomozást. A helper modulok önmagukban nem mutatják meg, milyen trigger-láncból, feltételekkel és entitás-kontextussal hívta meg őket a pálya.

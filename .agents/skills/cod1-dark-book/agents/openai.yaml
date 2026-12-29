@@ -1,0 +1,4 @@
+interface:
+  display_name: "CoD1 Dark Book"
+  short_description: "Trace CoD1 scripts, assets and playtest evidence"
+  default_prompt: "Use $cod1-dark-book to compare this CoD1 playtest with prior findings and identify the first missing transition."

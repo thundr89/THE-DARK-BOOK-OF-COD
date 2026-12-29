@@ -1,5 +1,7 @@
 # Agent & Engineer Debugging Workflow
 
+[Tracing SP events and stalled movement](../03-traps/sp-event-and-movement-cases.md) · Training / Pathfinder / Burnville
+
 > **Core Axiom:** Stock Call of Duty (2003) `.gsc` scripts have been battle-tested for 23 years. Treat them as **bug-free by default**. When an animation, trigger, AI squad, turret, vehicle, or gametype fails, the root cause almost always lies in `<VM_RUNTIME>` semantics, an `<ENGINE_*>` endpoint mismatch, or `.bsp`/`.map` entity-key translation — never mask it by rewriting retail scripts.
 
 > **Anti-pattern:** Starting an investigation inside generic helper scripts (`maps/_anim.gsc`, `animscripts/shared.gsc`, `maps/_utility.gsc`). Helpers rarely reveal *which* trigger, condition, entity context, or call order invoked them.

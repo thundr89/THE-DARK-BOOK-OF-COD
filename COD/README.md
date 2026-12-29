@@ -33,3 +33,4 @@ An engine-agnostic, corpus-verified technical reference of Call of Duty 1 (2003,
 | **03. Traps: Engine & Reimplementation** | [en/03-traps/engine-reimplementation-traps.md](en/03-traps/engine-reimplementation-traps.md) | [hu/03-traps/engine-reimplementation-traps.md](hu/03-traps/engine-reimplementation-traps.md) |
 | **03. Traps: Agent & Workflow Errors** | [en/03-traps/agent-and-workflow-traps.md](en/03-traps/agent-and-workflow-traps.md) | [hu/03-traps/agent-and-workflow-traps.md](hu/03-traps/agent-and-workflow-traps.md) |
 | **03. Traps: Retail CoD1 Corpus Quirks** | [en/03-traps/retail-cod1-quirks.md](en/03-traps/retail-cod1-quirks.md) | [hu/03-traps/retail-cod1-quirks.md](hu/03-traps/retail-cod1-quirks.md) |
+| **03. SP events and movement / SP események és mozgás** | [Case studies](en/03-traps/sp-event-and-movement-cases.md) | [Esettanulmányok](hu/03-traps/sp-event-and-movement-cases.md) |

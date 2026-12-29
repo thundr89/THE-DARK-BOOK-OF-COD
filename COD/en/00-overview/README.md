@@ -1,5 +1,7 @@
 # CoD1 (2003, v1.5) Architecture & Format Map
 
+[Tracing SP events and stalled movement](../03-traps/sp-event-and-movement-cases.md) · Training / Pathfinder / Burnville
+
 Call of Duty 1 (v1.5) packages game data into ZIP archives (`pak0.pk3`–`pakb.pk3`):
 - **809 `.gsc` scripts** (657 reachable SP, 120 reachable MP, 4 shared helpers, 36 orphan stock files)
 - **349 distinct GSC Engine Calls** (74 shared SP ∩ MP, 221 SP-only, 54 MP-only)

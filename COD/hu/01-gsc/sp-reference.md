@@ -1,5 +1,7 @@
 # Singleplayer GSC Referencia (657 szkript · 13 Helper csoport · 221 SP-only Engine Call)
 
+[SP események és elakadások nyomkövetése](../03-traps/sp-event-and-movement-cases.md) · Training / Pathfinder / Burnville
+
 > A 74 közös (SP ∩ MP) hívás deduplikálva a [`shared-api.md`](shared-api.md) dokumentumban található.
 
 ## 1. SP Belépési Csatornák

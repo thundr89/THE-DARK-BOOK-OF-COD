@@ -1,5 +1,7 @@
 # Engine és Reimplementációs Trapek
 
+[SP események és elakadások nyomkövetése](../03-traps/sp-event-and-movement-cases.md) · Training / Pathfinder / Burnville
+
 Igazolt motor- és reimplementációs csapdák a VM, AI, animáció, mentés, UI és ütközés alrendszerekben. Minden belső végpont `<ENGINE_*>`, `<VM_*>`, `<HOST_*>` placeholderrel szerepel.
 
 Összes bejegyzés: **11**

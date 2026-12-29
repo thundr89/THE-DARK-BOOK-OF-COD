@@ -1,5 +1,7 @@
 # Singleplayer GSC Reference (657 Scripts · 13 Helper Groups · 221 SP-Only Engine Calls)
 
+[Tracing SP events and stalled movement](../03-traps/sp-event-and-movement-cases.md) · Training / Pathfinder / Burnville
+
 > Shared SP ∩ MP calls (74) are documented once in [`shared-api.md`](shared-api.md).
 
 ## 1. SP Entry Channels
